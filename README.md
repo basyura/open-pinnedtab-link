@@ -1,6 +1,15 @@
 README
 ======
-This documents describes details of the open pinned-tab chorome extension.
+Open PinnedTab Link is a Chrome extension that opens links from pinned tabs in new tabs.
+
+Changes in this fork
+--------------------
+This fork of [Yasuhiro ABE's Open PinnedTab Link](https://github.com/YasuhiroABE/open-pinnedtab-link)
+was modified by basyura.
+
+- Migrated the extension to Manifest V3 and replaced the background page with a service worker.
+- Moved settings from `localStorage` to `chrome.storage.local` to preserve them across updates.
+- Fixed issues with link handling in pinned tabs and saving options.
 
 Licenses
 --------

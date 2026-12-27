@@ -1,4 +1,7 @@
-// Copyright (C) 2011 Yasuhiro ABE. Licensed under the Apache License, Version 2.0.
+// Copyright (C) 2011 Yasuhiro ABE, yasu@yasundial.org.
+// Licensed under the Apache License, Version 2.0.
+// Modified by basyura.
+
 const defaults = {
   opts_enabled_default: true,
   opts_external_link_only_default: false,

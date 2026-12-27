@@ -1,6 +1,7 @@
 /** -*- coding: utf-8; mode: css -*-
    *
    * Copyright (C) 2011-2012 Yasuhiro ABE <yasu@yasundial.org>
+   * Modified by basyura.
    *
    */
 
@@ -36,7 +37,7 @@ function save_options() {
 }
 
 function set_text() {
-  var list = new Array("top_title", "opts_title","opts_title_enabled","opts_title_exclude","opts_button_reset","opts_button_save","localdata_table_title", "localdata_button_removeall", "localdata_table_label_keys", "localdata_table_label_values", "opts_header_title", "opts_header_true", "opts_header_false", "opts_note","localdata_note","opts_contextmenu_enabled", "opts_header_title2", "opts_header_true2", "opts_header_false2");
+  var list = new Array("top_title", "opts_title","opts_title_enabled","opts_title_exclude","opts_button_reset","opts_button_save","localdata_table_title", "localdata_button_removeall", "localdata_table_label_keys", "localdata_table_label_values", "opts_header_title", "opts_header_true", "opts_header_false", "opts_note","localdata_note","opts_contextmenu_enabled", "opts_header_title2", "opts_header_true2", "opts_header_false2", "modification_notice");
   for(var i=0; i < list.length; i++) {
     var e = document.getElementById(list[i]);
     var t = document.createTextNode(chrome.i18n.getMessage(list[i]));

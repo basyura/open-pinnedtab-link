@@ -1,4 +1,7 @@
 {
+  "modification_notice": {
+    "message": "Modified by basyura."
+  },
   "manifest_desc": {
     "message": "ピンタブの中から開くリンクを新しいタブに表示します。"
   },

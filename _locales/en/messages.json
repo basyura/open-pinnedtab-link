@@ -1,4 +1,7 @@
 {
+  "modification_notice": {
+    "message": "Modified by basyura."
+  },
   "manifest_desc": {
     "message": "Open links from pinned tabs into new tabs."
   },
